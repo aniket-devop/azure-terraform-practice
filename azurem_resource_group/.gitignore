@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Ignore secrets
+*.tfvars
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
